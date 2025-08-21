@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="./assets/imagens/1-8080ca4f.ico" type="image/x-icon">
+        
+        <!-- Normalize Css -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <!-- Puxando o Css -->
+        <link rel="stylesheet" href="./assets/css/global.css">
+        
+        <!-- Links Font Roboto -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+
+        <title>Pokedex</title>
+    </head>
+
+    <body>
+        
+        <section class="content">
+            <div class="header">
+                <img src="./assets/imagens/pokemon-logo.png" alt="Logo Pokemon" class="logo-pokemon">
+                <img src="./assets/imagens/pokebola.png" alt="Pokebola ">
+            </div>
+
+            <ol id="pokemonList" class="pokemons">
+                <!-- <li class="pokemon">
+                    <span class="number">#001</span>
+                    <span class="nome">Bulbasaur</span>
+
+                    <div class="detail">
+                        <ol class="types">
+                            <li class="type">Grass</li>
+                            <li class="type">Poison</li>
+                        </ol>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/dream-world/1.svg" alt="Bulbasaur">
+                    </div>
+                </li> -->
+            </ol>
+
+            
+            <section class="info-card hidden" id="card">
+
+                <div class="header-card">
+
+                    <div class="function-buttons">
+                        <i class="fa-solid fa-arrow-left-long" id="closeBtn"></i>
+                        <i class="fa-solid fa-heart" style="color: #e10e0e;"></i>
+                    </div>
+
+                    <div class="infos-header">
+                        <div class="name-card">Pikachu</div>
+                        <div class="number-card">#3</div>
+                    </div>
+                </div>
+
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/dream-world/25.svg" alt="exemplo">
+                
+                
+                
+                <div class="ul-infos">
+                    <ul>
+                        <li>Habilidades <span>Eletrico</span> </li>
+                        <li>Tamanho  <span>150cm</span> </li>
+                        <li>Peso <span>6,9kg</span> </li>
+                    </ul>
+                </div>
+
+            </section>
+
+            <div class="overlay hidden" id="overlay"></div>
+
+
+            <div class="pagination">
+                <button id="loadMoreButton" type="button">Load More</button>
+                <button id="backToTop" type="button" ><i class="fa-solid fa-arrow-up"></i></button>
+            </div>
+        </section>
+
+
+
+
+        <!-- Puxando o JS -->
+        <script src="./assets/js/pokemon-model.js"></script>
+        <script src="./assets/js/poke-api.js"></script>
+        <script src="./assets/js/main.js"></script>
+        <script src="/assets/js/card.js"></script>
+        <script src="https://kit.fontawesome.com/b6402fb88d.js" crossorigin="anonymous"></script>
+    </body>
+</html>
